@@ -3,7 +3,7 @@
 [![Glama MCP server](https://glama.ai/mcp/servers/pg836bshvk/badge)](https://glama.ai/mcp/servers/sallim-app/contract-compass)
 
 > **Korean public procurement law MCP server & web service** — a deterministic rule
-> engine for contract-method decisions (94 rules encoded directly from statutes), a
+> engine for contract-method decisions (140 rules encoded directly from statutes), a
 > searchable corpus of Korean procurement statutes/regulations/adjudication tables,
 > and live court precedents & authoritative interpretations from law.go.kr.
 > All MCP tools are **LLM-free**: your AI client does the reasoning, this server
@@ -13,7 +13,7 @@
 발주하려는 계약(공사·용역·물품)에 적용 가능한 계약방법(입찰·수의계약·제한경쟁 등)과
 법령 근거를 결정론적으로 안내하는 오픈소스 웹서비스 + **MCP 서버**입니다.
 
-- **결정 위저드**: 계약유형·추정가격·조건을 입력하면 룰엔진(법령 직접 인코딩 94룰)이
+- **결정 위저드**: 계약유형·추정가격·조건을 입력하면 룰엔진(법령 직접 인코딩 140룰)이
   적용 가능한 계약방법·낙찰자 결정방법·적격심사 기준을 후보와 근거 조문과 함께 제시
 - **법령 챗봇(Ask)**: 국가계약법령·계약예규·감사원 공공계약 실무가이드 등 공개 코퍼스
   기반 RAG 검색 + 인용 답변 (웹 UI 전용)
